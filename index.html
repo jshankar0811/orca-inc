@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Orca Inc.</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas"></canvas>
+  <div id="ui">
+    <div id="header">
+      <h1>ORCA INC.</h1>
+      <div id="currency">
+        <span id="voidPearlCount">0</span>
+        <span class="label">void pearls</span>
+      </div>
+      <div id="perSecond">
+        <span id="ppsCount">0</span>
+        <span class="label">/ sec</span>
+      </div>
+    </div>
+
+    <div id="sidebar">
+      <div id="upgradesPanel">
+        <h2>POD</h2>
+        <div id="upgradeList"></div>
+      </div>
+      <div id="missionsPanel">
+        <h2>MISSIONS</h2>
+        <div id="missionList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
