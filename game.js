@@ -1,5 +1,3 @@
-import * as THREE from 'three';
-
 // ─── Renderer ────────────────────────────────────────────────────────────────
 const canvas = document.getElementById('gameCanvas');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
